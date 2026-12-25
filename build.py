@@ -9,6 +9,15 @@ EMAIL = "contact@wohan.tech"
 MARK = '<svg viewBox="0 0 40 26" aria-hidden="true"><path d="M3 0v13a8.5 8.5 0 0 0 17 0V0M20 13a8.5 8.5 0 0 0 17 0V0" fill="none" stroke="currentColor" stroke-width="5"/></svg>'
 WAVES = '''<svg class="waves" aria-hidden="true"><defs><pattern id="w" width="56" height="28" patternUnits="userSpaceOnUse"><path d="M0 0a28 28 0 0 0 56 0M-28 0a28 28 0 0 0 28 28a28 28 0 0 0 28-28M28 0a28 28 0 0 0 28 28" fill="none" stroke="currentColor" stroke-width="2"/></pattern></defs><rect width="100%" height="100%" fill="url(#w)"/></svg>'''
 
+# Photos in assets/img are all CC0 (free for commercial use, no credit required):
+#   harbour, og   commons.wikimedia.org/w/index.php?curid=55073752 (Bernard Spragg)
+#   ferry         rawpixel.com/image/4023212
+#   consulting    stocksnap.io/photo/flowchart-whiteboard-CDC8HFPYWR
+#   development   rawpixel.com/image/5924954
+#   hardware      stocksnap.io/photo/circuit-card-UZ4LJ7CJMN
+#   trade         rawpixel.com/image/8732370
+SERVICE_IMGS = ["consulting", "development", "hardware", "trade"]
+
 EN = dict(
   lang="en", path="/", other=("/zh/", "zh-Hans", "中文"),
   title="Wohan Tech Limited | Technology consulting and development, Hong Kong",
@@ -17,6 +26,8 @@ EN = dict(
   nav=[("#services","Services"),("#work","How we work"),("#company","Contact")],
   h1="Technology consulting and development, from Hong Kong.",
   lede="Wohan Tech Limited helps small, mid-sized and early-stage companies plan, build and maintain software, AI applications and connected hardware, and bring technology across borders.",
+  alt=dict(harbour="Hong Kong Island skyline seen across Victoria Harbour", ferry="A green and white Star Ferry crossing Victoria Harbour",
+    services=["A person drawing a system flowchart on a whiteboard","Source code on a monitor","Close-up of a green circuit board","A container crane at a port at dusk"]),
   sh="Services", si="Four lines of business. A project can use one of them or run through all four.",
   services=[
     ("Technology consulting","We review the systems you have, tell you what is worth changing, and set out a plan your team can carry out.",["Architecture assessment","Cloud platform planning","System optimisation","Technical management advice"]),
@@ -45,6 +56,8 @@ ZH = dict(
   nav=[("#services","业务范围"),("#work","合作方式"),("#company","联系我们")],
   h1="立足香港的|技术咨询与|技术开发公司",
   lede="沃含科技有限公司为中小型企业和初创企业规划、开发并维护软件系统、人工智能应用和智能硬件，并协助技术跨境流通。",
+  alt=dict(harbour="从维多利亚港海面望向港岛天际线", ferry="驶过维多利亚港的绿白色天星小轮",
+    services=["一个人在白板上画系统流程图","显示器上的源代码","绿色电路板特写","黄昏时分港口的集装箱岸吊"]),
   sh="业务范围", si="四项业务，可以单独委托，也可以贯穿同一个项目。",
   services=[
     ("技术咨询","评估现有系统，指出值得改动的地方，并给出团队可以执行的方案。",["技术架构评估","云平台应用规划","系统优化建议","技术管理咨询"]),
@@ -88,9 +101,10 @@ def page(d):
 <meta property="og:title" content="{e(d['title'])}">
 <meta property="og:description" content="{e(d['desc'])}">
 <meta property="og:url" content="{SITE}{d['path']}">
+<meta property="og:image" content="{SITE}/assets/img/og.jpg">
 '''
     h1 = "".join(f'<span class="nb">{e(x)}</span>' for x in d['h1'].split('|')) if '|' in d['h1'] else e(d['h1'])
-    services = "".join(f'<article class="service"><h3>{e(t)}</h3><p>{e(p)}</p><ul>{"".join(f"<li>{e(x)}</li>" for x in l)}</ul></article>\n' for t, p, l in d["services"])
+    services = "".join(f'<article class="service"><img src="/assets/img/{img}.webp" width="960" height="640" alt="{e(alt)}" loading="lazy"><div><h3>{e(t)}</h3><p>{e(p)}</p></div><ul>{"".join(f"<li>{e(x)}</li>" for x in l)}</ul></article>\n' for (t, p, l), img, alt in zip(d["services"], SERVICE_IMGS, d["alt"]["services"]))
     steps = "".join(f"<li><h3>{e(t)}</h3><p>{e(p)}</p></li>\n" for t, p in d["steps"])
     nav = "".join(f'<a href="{h}">{e(t)}</a>' for h, t in d["nav"])
     rows = "".join(f"<div><dt>{e(k)}</dt><dd>{v}</dd></div>\n" for k, v in dl)
@@ -98,6 +112,7 @@ def page(d):
 <header class="top">
 <div class="wrap bar"><a class="brand" href="{d['path']}">{MARK}{d['brand']}</a><nav>{nav}<a href="{o}" lang="{olang}" hreflang="{olang}">{oname}</a></nav></div>
 <div class="wrap hero"><h1>{h1}</h1><p class="lede">{e(d['lede'])}</p></div>
+<img class="harbour" src="/assets/img/harbour-1200.webp" srcset="/assets/img/harbour-1200.webp 1200w, /assets/img/harbour-2400.webp 2400w" sizes="100vw" width="2400" height="1100" alt="{e(d['alt']['harbour'])}" fetchpriority="high">
 {WAVES}
 </header>
 <main id="main">
@@ -105,7 +120,7 @@ def page(d):
 {services}</div></div></section>
 <section id="work" class="work"><div class="wrap"><h2>{d['wh']}</h2><p class="intro">{e(d['wi'])}</p><ol class="steps">
 {steps}</ol></div></section>
-<section><div class="wrap clients"><h2>{d['ch']}</h2><div>{"".join(f"<p>{e(p)}</p>" for p in d['cp'])}</div></div></section>
+<section><div class="wrap clients"><img src="/assets/img/ferry.webp" width="1024" height="700" alt="{e(d['alt']['ferry'])}" loading="lazy"><div><h2>{d['ch']}</h2>{"".join(f"<p>{e(p)}</p>" for p in d['cp'])}</div></div></section>
 <section id="company" class="company"><div class="wrap"><h2>{d['coh']}</h2><p class="intro">{e(d['coi'])}</p><dl>
 {rows}</dl></div></section>
 </main>
