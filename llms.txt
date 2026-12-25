@@ -8,7 +8,7 @@
 - Terms: Once the project is paid for, the source code is yours. We can sign a non-disclosure agreement before you share details. The same person looks after your project from the first conversation to delivery.
 - Office: Room 2705, 27/F, China Resources Building, 26 Harbour Road, Wan Chai, Hong Kong
 - Contact: contact@wohan.tech. Write to us in English or Chinese. We reply within two working days, then arrange a first conversation. There is no charge before a contract is signed.
-- Past projects on this site were done by the company's core members before joining Wohan Tech. They are not Wohan Tech client projects.
+- Past projects on this site are ones its core members worked on at other companies. They are not Wohan Tech client projects.
 - The entries under "Client cases" are examples of how the company would approach common requests. They are not client work.
 
 Every page is static HTML and also available as Markdown at the same address plus `index.md`.

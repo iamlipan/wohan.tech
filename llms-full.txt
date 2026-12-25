@@ -54,7 +54,7 @@ For example: You want to bring in software or equipment from abroad and need lic
 
 ## Past projects
 
-Work our core members did before joining Wohan Tech.
+Projects our core members worked on at other companies.
 
 ### Early-education SaaS platform
 
@@ -69,6 +69,12 @@ Education technology. A single legacy system rebuilt as microservices, with cont
 Consumer mobile. A party games app for groups of friends, built from scratch.
 
 - 17M activations
+
+### AI recorder card and companion app
+
+Connected hardware and AI. A recorder card that works with a phone app: meeting recordings become text, then a summary and a to-do list.
+
+- Recording → Text → Summary and to-dos
 
 ### Open platform and device integration
 
@@ -342,7 +348,7 @@ Source: https://wohan.tech/hk/
 
 ## 過往項目
 
-核心成員加入沃含科技之前完成的項目。
+核心成員在其他公司參與的項目。
 
 ### 幼兒教育 SaaS 平台
 
@@ -357,6 +363,12 @@ Source: https://wohan.tech/hk/
 消費者流動應用程式。面向朋友聚會的多人遊戲應用，從零開始開發。
 
 - 1,700萬 啟用用戶
+
+### AI 錄音卡與配套應用程式
+
+智能硬件與人工智能。錄音卡與手機應用程式配合使用，把會議錄音轉成文字，再整理出紀要和待辦事項。
+
+- 錄音 → 文字 → 紀要與待辦
 
 ### 開放平台與設備接入
 
@@ -630,7 +642,7 @@ Source: https://wohan.tech/zh/
 
 ## 过往项目
 
-核心成员加入沃含科技之前完成的项目。
+核心成员在其他公司参与的项目。
 
 ### 幼教 SaaS 平台
 
@@ -645,6 +657,12 @@ Source: https://wohan.tech/zh/
 消费级移动应用。面向朋友聚会的多人游戏应用，从零做起。
 
 - 1,700万 激活用户
+
+### AI 录音卡与配套应用
+
+智能硬件与人工智能。录音卡与手机应用配合使用，把会议录音转成文字，再整理出纪要和待办事项。
+
+- 录音 → 文字 → 纪要与待办
 
 ### 开放平台与设备接入
 

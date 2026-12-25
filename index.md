@@ -52,7 +52,7 @@ For example: You want to bring in software or equipment from abroad and need lic
 
 ## Past projects
 
-Work our core members did before joining Wohan Tech.
+Projects our core members worked on at other companies.
 
 ### Early-education SaaS platform
 
@@ -67,6 +67,12 @@ Education technology. A single legacy system rebuilt as microservices, with cont
 Consumer mobile. A party games app for groups of friends, built from scratch.
 
 - 17M activations
+
+### AI recorder card and companion app
+
+Connected hardware and AI. A recorder card that works with a phone app: meeting recordings become text, then a summary and a to-do list.
+
+- Recording → Text → Summary and to-dos
 
 ### Open platform and device integration
 

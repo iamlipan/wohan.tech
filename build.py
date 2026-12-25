@@ -26,7 +26,7 @@ MARK = '<svg viewBox="0 0 40 26" aria-hidden="true"><path d="M3 0v13a8.5 8.5 0 0
 # map.svg: drawn from OpenStreetMap data (ODbL; the credit on the map must stay). The office is at 1120,620 in its 2360x1000 frame.
 SERVICE_IMGS = ["consulting", "development", "hardware", "trade"]
 
-CASE_IDS = ["saas", "app", "platform", "education"]
+CASE_IDS = ["saas", "app", "recorder", "platform", "education"]
 UPDATED = ("25 December 2026", "2026 年 12 月 25 日")
 GEO = "22.280022,114.17547"
 MODIFIED = "2026-12-25"  # sitemap date: change it when page content changes
@@ -59,10 +59,11 @@ EN = dict(
     ("Technology import and export","We help clients license, source and transfer software, equipment and technical know-how between markets, in line with the rules that apply in each.",["Technology licensing and transfer","Cross-border technical services","Software and equipment sourcing","Technical documentation and handover"],"You want to bring in software or equipment from abroad and need licensing, integration and handover arranged."),
   ],
   eg="For example",
-  eh="Past projects", ei="Work our core members did before joining Wohan Tech.",
+  eh="Past projects", ei="Projects our core members worked on at other companies.",
   cases=[
     ("Early-education SaaS platform","Education technology","A single legacy system rebuilt as microservices, with containers and automatic scaling to absorb peak traffic.",[("2,000","+","kindergartens"),("2","M+","total users"),("700","K+","monthly active users")]),
     ("Social entertainment app","Consumer mobile","A party games app for groups of friends, built from scratch.",[("17","M","activations")]),
+    ("AI recorder card and companion app","Connected hardware and AI","A recorder card that works with a phone app: meeting recordings become text, then a summary and a to-do list.",("Recording","Text","Summary and to-dos")),
     ("Open platform and device integration","Software and connected devices","Devices from different manufacturers, connected to one system.",[]),
     ("Regional and school education systems","Public sector and schools","Tiered permissions, shared resource libraries and mobile editing for districts and schools.","Four curriculum and school information projects, connected to education data platforms in four areas."),
   ],
@@ -135,10 +136,11 @@ ZH = dict(
     ("技术进出口","协助客户在不同市场之间许可、采购和转让软件、设备与技术，并遵守各地适用的规定。",["技术许可与转让","跨境技术服务","软件与设备采购","技术文档与交接"],"想引进海外的软件或设备，需要有人安排许可、对接和技术交接。"),
   ],
   eg="例如",
-  eh="过往项目", ei="核心成员加入沃含科技之前完成的项目。",
+  eh="过往项目", ei="核心成员在其他公司参与的项目。",
   cases=[
     ("幼教 SaaS 平台","教育科技","系统从单体架构迁移到微服务，用容器化和弹性伸缩应对访问高峰。",[("2,000","+","家幼儿园"),("200","万+","累计用户"),("70","万+","月活跃用户")]),
     ("社交娱乐应用","消费级移动应用","面向朋友聚会的多人游戏应用，从零做起。",[("1,700","万","激活用户")]),
+    ("AI 录音卡与配套应用","智能硬件与人工智能","录音卡与手机应用配合使用，把会议录音转成文字，再整理出纪要和待办事项。",("录音","文字","纪要与待办")),
     ("开放平台与设备接入","软件与智能设备","把不同厂商的设备接入同一套系统。",[]),
     ("区域与园所教育系统","公共部门与学校","为区域和园所提供分级权限、共享资源库和移动端编辑。","完成四个课程资源与园所信息化项目，对接四个地区的教育数据平台。"),
   ],
@@ -209,10 +211,11 @@ HK = dict(
     ("技術進出口","協助客戶在不同市場之間許可、採購和轉讓軟件、設備與技術，並遵守各地適用的規定。",["技術許可與轉讓","跨境技術服務","軟件與設備採購","技術文件與交接"],"想引進海外的軟件或設備，需要有人安排許可、對接和技術交接。"),
   ],
   eg="例如",
-  eh="過往項目", ei="核心成員加入沃含科技之前完成的項目。",
+  eh="過往項目", ei="核心成員在其他公司參與的項目。",
   cases=[
     ("幼兒教育 SaaS 平台","教育科技","系統從單體架構遷移到微服務，用容器化和彈性伸縮應對使用高峰。",[("2,000","+","間幼稚園"),("200","萬+","累計用戶"),("70","萬+","月活躍用戶")]),
     ("社交娛樂應用","消費者流動應用程式","面向朋友聚會的多人遊戲應用，從零開始開發。",[("1,700","萬","啟用用戶")]),
+    ("AI 錄音卡與配套應用程式","智能硬件與人工智能","錄音卡與手機應用程式配合使用，把會議錄音轉成文字，再整理出紀要和待辦事項。",("錄音","文字","紀要與待辦")),
     ("開放平台與設備接入","軟件與智能設備","把不同廠商的設備接入同一套系統。",[]),
     ("地區與學校教育系統","公共部門與學校","為地區和學校提供分級權限、共享資源庫和流動裝置編輯。","完成四個課程資源與學校資訊系統項目，對接四個地區的教育數據平台。"),
   ],
@@ -320,7 +323,7 @@ def md(d, key=""):
     services = "\n\n".join(f"### {t}\n\n{p}\n\n" + "\n".join(f"- {x}" for x in l) + f"\n\n{d['eg']}{'：' if zh else ': '}{eg}" for t, p, l, eg in d["services"])
     points = lambda ps: "\n".join(f"{i}. **{t}**{'：' if zh else ': '}{p}" for i, (t, p) in enumerate(ps, 1))
     if not key:
-        cases = "\n\n".join(f"### {t}\n\n{k}{'。' if zh else '. '}{p}" + (f"\n\n{f}" if isinstance(f, str) else "".join(f"\n- {n}{u} {x}" if i else f"\n\n- {n}{u} {x}" for i, (n, u, x) in enumerate(f))) + ("" if f else f"\n\n- {(('、') if zh else ', ').join(d['devices'])} → {d['hub']}") for t, k, p, f in d["cases"])
+        cases = "\n\n".join(f"### {t}\n\n{k}{'。' if zh else '. '}{p}" + (f"\n\n{f}" if isinstance(f, str) else "\n\n- " + " → ".join(f) if isinstance(f, tuple) else "".join(f"\n- {n}{u} {x}" if i else f"\n\n- {n}{u} {x}" for i, (n, u, x) in enumerate(f))) + ("" if f else f"\n\n- {(('、') if zh else ', ').join(d['devices'])} → {d['hub']}") for t, k, p, f in d["cases"])
         out = [f"# {d['h1'].replace('|', '')}", d["lede"], f"## {d['sh']}", d["si"], services, f"## {d['eh']}", d["ei"], cases, f"## {d['xh']}", d["xi"], "\n\n".join(f"### {t}\n\n" + "\n".join(f"- {k}{'：' if zh else ': '}{v}" for k, v in zip(d["xl"], (a, b, ('、' if zh else ', ').join(c)))) for t, a, b, c in d["examples"]),
                *([f"## {d['qh']}"] + [f"> {q}\n>\n> {who}{'，' if zh else ', '}{role}" for q, who, role in d["quotes"]] if d["quotes"] else []), f"## {d['wh']}", d["wi"], points(d["steps"]), "\n".join(f"- **{t}**{'：' if zh else ': '}{p}" for t, p in d["promises"]),
                f"## {d['ch']}", "\n".join(f"- {x}" for x in d["markets"]), *d["cp"], f"## {d['th']}", d["ti"], d["ta"], "\n".join(f"- {x}" for x in d["asks"])]
@@ -427,8 +430,14 @@ def page(d):
     def case(i, t, k, p, figs):
         if isinstance(figs, str):
             return f'<li class="c{i}" id="{CASE_IDS[i]}"><div class="txt"><p class="tag">{e(k)}</p><h3>{e(t)}</h3><p>{e(p)}</p></div><p class="sum">{e(figs)}</p></li>\n'
+        if isinstance(figs, tuple):
+            wave = "".join(f'<path d="M{6 + n * 9} {40 - h}v{2 * h}"/>' for n, h in enumerate((6, 14, 26, 12, 32, 20, 9, 24, 34, 16, 28, 11, 5)))
+            text = "".join(f'<path d="M4 {y}h{w}"/>' for y, w in ((10, 112), (30, 88), (50, 104), (70, 60)))
+            todo = "".join(f'<path d="M4 {y}l6 6 11-12M36 {y}h{w}"/>' for y, w in ((14, 80), (40, 58), (66, 72)))
+            art = "".join(f'<li><svg viewBox="0 0 120 80" aria-hidden="true">{x}</svg>{e(t)}</li>' for x, t in zip((wave, text, todo), figs))
+            return f'<li class="c{i}" id="{CASE_IDS[i]}"><div class="txt"><p class="tag">{e(k)}</p><h3>{e(t)}</h3><p>{e(p)}</p></div><ol class="flow">{art}</ol></li>\n'
         art = "".join(f'<div><dd>{n}<small>{u}</small></dd><dt>{e(x)}</dt></div>' for n, u, x in figs)
-        art = f'<dl>{art}</dl>' if figs else f'<div class="hub"><ul>{"".join(f"<li>{e(x)}</li>" for x in d["devices"])}</ul><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 16.7C60 16.7 40 50 100 50M0 50H100M0 83.3C60 83.3 40 50 100 50"/></svg><b>{e(d["hub"])}</b></div>'
+        art = f'<dl>{art}</dl>' if figs else f'<div class="hub"><ul>{"".join(f"<li>{e(x)}</li>" for x in d["devices"])}</ul><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14.4C60 14.4 40 50 100 50M0 50H100M0 85.6C60 85.6 40 50 100 50"/></svg><b>{e(d["hub"])}</b></div>'
         return f'<li class="c{i}" id="{CASE_IDS[i]}"><div class="txt"><p class="tag">{e(k)}</p><h3>{e(t)}</h3><p>{e(p)}</p></div>{art}</li>\n'
     cases = "".join(case(i, *c) for i, c in enumerate(d["cases"]))
     steps = "".join(f'<li style="--n:{i}"><span class="cup" aria-hidden="true">{i}</span><h3>{e(t)}</h3><p>{e(p)}</p></li>\n' for i, (t, p) in enumerate(d["steps"], 1))
@@ -485,7 +494,7 @@ def links(d):
 - Terms: {' '.join(p for t, p in EN['promises'])}
 - Office: {', '.join(EN['addr'])}
 - Contact: {EMAIL}. {EN['ti']}
-- Past projects on this site were done by the company's core members before joining Wohan Tech. They are not Wohan Tech client projects.
+- Past projects on this site are ones its core members worked on at other companies. They are not Wohan Tech client projects.
 - The entries under "Client cases" are examples of how the company would approach common requests. They are not client work.
 
 Every page is static HTML and also available as Markdown at the same address plus `index.md`.
