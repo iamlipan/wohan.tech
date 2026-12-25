@@ -1,0 +1,40 @@
+# Wohan Tech Limited (沃含科技有限公司)
+
+> Wohan Tech Limited is a Hong Kong company providing technology consulting, technology development, software and hardware development, and technology import and export.
+
+- Services: Technology consulting; AI and business systems; Software and connected hardware; Technology import and export
+- Markets: Hong Kong, Mainland China, North America
+- Working languages: English and Chinese
+- Terms: Once the project is paid for, the source code is yours. We can sign a non-disclosure agreement before you share details. The same person looks after your project from the first conversation to delivery.
+- Office: Room 2705, 27/F, China Resources Building, 26 Harbour Road, Wan Chai, Hong Kong
+- Contact: contact@wohan.tech. Write to us in English or Chinese. We reply within two working days, then arrange a first conversation. There is no charge before a contract is signed.
+- Past projects on this site were done by the company's core members before joining Wohan Tech. They are not Wohan Tech client projects.
+- The entries under "Client cases" are examples of how the company would approach common requests. They are not client work.
+
+Every page is static HTML and also available as Markdown at the same address plus `index.md`.
+
+## English
+
+- [Wohan Tech](https://wohan.tech/index.md): Wohan Tech Limited is a Hong Kong company providing technology consulting, technology development, software and hardware development, and technology import and export.
+- [About Wohan Tech](https://wohan.tech/about/index.md): Who Wohan Tech Limited is, who runs your project, and what you can expect: a written contract, staged delivery and source code that belongs to you.
+- [Privacy policy](https://wohan.tech/privacy/index.md): How Wohan Tech Limited handles personal data on this website and in email enquiries.
+- [Terms of use](https://wohan.tech/terms/index.md): Terms for using the Wohan Tech Limited website.
+
+## 繁體中文（香港）
+
+- [沃含科技](https://wohan.tech/hk/index.md): 沃含科技有限公司是一家香港公司，業務包括技術諮詢、技術開發、軟硬件開發以及技術進出口。
+- [關於沃含科技](https://wohan.tech/hk/about/index.md): 沃含科技有限公司是誰、由誰負責你的項目，以及你會得到什麼：書面合約、分階段交付、歸你所有的原始碼。
+- [私隱政策](https://wohan.tech/hk/privacy/index.md): 沃含科技有限公司如何處理網站瀏覽和電郵查詢中的個人資料。
+- [使用條款](https://wohan.tech/hk/terms/index.md): 沃含科技有限公司網站的使用條款。
+
+## 简体中文
+
+- [沃含科技](https://wohan.tech/zh/index.md): 沃含科技有限公司是一家香港公司，业务包括技术咨询、技术开发、软硬件开发以及技术进出口。
+- [关于沃含科技](https://wohan.tech/zh/about/index.md): 沃含科技有限公司是谁、由谁负责你的项目，以及你会得到什么：书面合同、分阶段交付、归你所有的源代码。
+- [隐私政策](https://wohan.tech/zh/privacy/index.md): 沃含科技有限公司如何处理网站访问和邮件咨询中的个人资料。
+- [使用条款](https://wohan.tech/zh/terms/index.md): 沃含科技有限公司网站的使用条款。
+
+## Optional
+
+- [Full text of the site](https://wohan.tech/llms-full.txt): every page in English, Traditional Chinese and Simplified Chinese in one file
+- [Sitemap](https://wohan.tech/sitemap.xml)

@@ -1,0 +1,861 @@
+Source: https://wohan.tech/
+
+# Technology consulting and development, from Hong Kong.
+
+Wohan Tech Limited helps small, mid-sized and early-stage companies plan, build and maintain software, AI applications and connected hardware, and source, license or transfer technology across borders.
+
+## Services
+
+Four services. A project can use one of them or run through all four.
+
+### Technology consulting
+
+We review the systems you have, tell you what is worth changing, and set out a plan your team can carry out.
+
+- Architecture assessment
+- Cloud platform planning
+- System optimisation
+- Technical management advice
+
+For example: Your system is slow and hard to change, and you are not sure whether to fix it or replace it.
+
+### AI and business systems
+
+We turn a business need into a working system, including AI features built into the tools your staff and customers already use.
+
+- AI application development
+- Large language model integration
+- Enterprise system design
+- Integration with existing systems
+
+For example: Orders, stock and quotes are spread across Excel, email and WhatsApp, and you want them in one system that also reads invoices.
+
+### Software and connected hardware
+
+We develop mobile, web and back-end software, and the firmware and companion apps that connected devices depend on.
+
+- Mobile and web applications
+- Back-end and cloud services
+- Device firmware and connectivity
+- Testing, deployment and support
+
+For example: You need an ordering app for customers, or a device that connects to a phone and reports its data.
+
+### Technology import and export
+
+We help clients license, source and transfer software, equipment and technical know-how between markets, in line with the rules that apply in each.
+
+- Technology licensing and transfer
+- Cross-border technical services
+- Software and equipment sourcing
+- Technical documentation and handover
+
+For example: You want to bring in software or equipment from abroad and need licensing, integration and handover arranged.
+
+## Past projects
+
+Work our core members did before joining Wohan Tech.
+
+### Early-education SaaS platform
+
+Education technology. A single legacy system rebuilt as microservices, with containers and automatic scaling to absorb peak traffic.
+
+- 2,000+ kindergartens
+- 2M+ total users
+- 700K+ monthly active users
+
+### Social entertainment app
+
+Consumer mobile. A party games app for groups of friends, built from scratch.
+
+- 17M activations
+
+### Open platform and device integration
+
+Software and connected devices. Devices from different manufacturers, connected to one system.
+
+- Health screening, Wristband, Attendance → Open platform
+
+### Regional and school education systems
+
+Public sector and schools. Tiered permissions, shared resource libraries and mobile editing for districts and schools.
+
+Four curriculum and school information projects, connected to education data platforms in four areas.
+
+## Client cases
+
+Examples written around common requests, to show how we would approach them. They are not actual client projects.
+
+### A retailer whose order system keeps slowing down
+
+- The situation: The order system is eight years old. It stalls during promotions, and even a small change takes weeks.
+- What we would do: We would check the code, database and servers to find what slows it down, then compare the cost and risk of repairing it, replacing it in steps or rebuilding it.
+- What you would receive: An assessment report, A list of changes in order of priority, A cost estimate for each option
+
+### A trading company that retypes every document
+
+- The situation: Orders arrive by email and WhatsApp, stock lives in Excel, and staff retype invoices and packing lists every day.
+- What we would do: We would bring orders, stock and quotes into one system, then add document reading: the system fills in the fields from an invoice, and a colleague checks them before they are saved.
+- What you would receive: An order and stock system, Document reading with a human check, Source code and user guides
+
+### A device maker that wants its product online
+
+- The situation: Customers want to see device status on their phones, but the team has no firmware or app developers.
+- What we would do: We would first build one prototype that connects to a phone, to confirm the connection is stable and power use is acceptable. The production firmware, app and back end follow.
+- What you would receive: A working prototype, Firmware, app and back end, Test records and launch support
+
+### A company bringing overseas software to Hong Kong
+
+- The situation: It wants to use and resell an industry product from abroad, but is unsure what the licence allows and has nobody to handle the integration.
+- What we would do: We would list the rights needed, confirm use, resale and modification with the vendor, then arrange integration, localisation and technical handover. Your lawyer reviews the legal documents.
+- What you would receive: A list of licence requirements, The software, integrated and working, Technical documents in English and Chinese
+
+## How we work
+
+We work project by project, under a written contract, with delivery split into agreed stages.
+
+1. **Understand the need**: We talk through the goal, the constraints and what already exists.
+2. **Design the solution**: You receive a technical proposal with scope, stages and cost.
+3. **Build and test**: We develop in stages, and you review working results at each one.
+4. **Deliver and maintain**: We deploy, hand over source code and documentation, and stay available for maintenance and improvements.
+
+- **You own the code**: Once the project is paid for, the source code is yours.
+- **Confidential from the start**: We can sign a non-disclosure agreement before you share details.
+- **One lead throughout**: The same person looks after your project from the first conversation to delivery.
+
+## Where we take on projects
+
+- Hong Kong
+- Mainland China
+- North America
+
+We focus on small, mid-sized and early-stage companies in Hong Kong, from established businesses updating how they operate to technology and AI companies.
+
+We also take on projects in mainland China and North America, and work in English and Chinese.
+
+## Tell us about your project
+
+Write to us in English or Chinese. We reply within two working days, then arrange a first conversation. There is no charge before a contract is signed.
+
+It helps to include:
+
+- The problem you want to solve
+- The systems or products you have now
+- When you need it
+- Your budget range
+
+## Get in touch
+
+- WOHAN TECH LIMITED (沃含科技有限公司)
+- contact@wohan.tech
+- Room 2705, 27/F, China Resources Building, 26 Harbour Road, Wan Chai, Hong Kong
+- https://wohan.tech/
+
+---
+
+Source: https://wohan.tech/about/
+
+# About Wohan Tech
+
+We are a technology consulting and development company in Wan Chai, Hong Kong. We help small, mid-sized and early-stage companies with software, AI applications and connected hardware.
+
+## Who runs your project
+
+One person leads your project from the first conversation to the proposal, development and delivery. You always know who to ask, and you do not have to explain your business twice.
+
+Everything before a contract is signed is free of charge, including the first conversation.
+
+## What you can expect
+
+1. **A written contract**: Scope, stages and cost are set out in a technical proposal and agreed in writing before work starts.
+2. **Results you can check**: We deliver in stages, and you review working results at each one.
+3. **Code that belongs to you**: Once the project is paid for, the source code is yours, and we hand it over with its documentation.
+4. **Confidentiality**: We can sign a non-disclosure agreement before you share details.
+5. **One lead throughout**: You deal with the same person from start to finish.
+6. **Support after launch**: We stay available for maintenance and improvements.
+
+## Our lines of business
+
+- Technology consulting
+- Technology development
+- Software and hardware development
+- Technology import and export
+
+## Get in touch
+
+- WOHAN TECH LIMITED (沃含科技有限公司)
+- contact@wohan.tech
+- Room 2705, 27/F, China Resources Building, 26 Harbour Road, Wan Chai, Hong Kong
+- https://wohan.tech/
+
+---
+
+Source: https://wohan.tech/privacy/
+
+# Privacy policy
+
+Last updated: 25 December 2026
+
+## Who we are
+
+This policy covers the website wohan.tech and the emails you send us. Wohan Tech Limited, Room 2705, 27/F, China Resources Building, 26 Harbour Road, Wan Chai, Hong Kong, is responsible for the personal data described here.
+
+## When you visit this website
+
+We do not set cookies, run analytics or show advertising, and the site has no forms or accounts.
+
+If you choose a language with the switch on this site, your browser saves that choice so we can show the same language next time. It stays on your device, contains no personal data and is not sent to us. You can remove it by clearing the site data in your browser.
+
+The site is hosted on GitHub Pages. GitHub logs visitors' IP addresses for security purposes under its own privacy statement. The office map is an image on our own site. If you open a link to a map service, that service's privacy policy applies.
+
+## When you email us
+
+We receive your email address, your name if you give it, and whatever you include in the message. We use this to reply, to assess your enquiry, and to prepare and carry out a contract if we work together.
+
+Please do not send passwords, identity documents or other sensitive information in a first email.
+
+## Who else handles the data
+
+Our mailbox is provided by Alibaba Cloud, so emails are stored on its servers, which may be outside Hong Kong. We do not sell personal data. We disclose it only to service providers who help us run the business, or where the law requires it.
+
+## How long we keep it
+
+We keep correspondence for as long as we need it to deal with your enquiry or contract, or to meet legal obligations, and then delete it.
+
+## Your rights
+
+Under the Personal Data (Privacy) Ordinance (Cap. 486) you can ask for a copy of the personal data we hold about you and ask us to correct it. Write to contact@wohan.tech.
+
+## Changes
+
+If we change this policy, we will publish the new version on this page with a new date.
+
+## Get in touch
+
+- WOHAN TECH LIMITED (沃含科技有限公司)
+- contact@wohan.tech
+- Room 2705, 27/F, China Resources Building, 26 Harbour Road, Wan Chai, Hong Kong
+- https://wohan.tech/
+
+---
+
+Source: https://wohan.tech/terms/
+
+# Terms of use
+
+Last updated: 25 December 2026
+
+## About these terms
+
+These terms apply to your use of wohan.tech, which is run by Wohan Tech Limited. If you do not agree with them, please do not use the site.
+
+## Information on this site
+
+The site gives general information about our services. It is not an offer or professional advice. Any work we do for you is governed by the written contract we sign with you, not by this site.
+
+We try to keep the content accurate and current, but do not guarantee that it is complete or free of errors.
+
+## Content and trade marks
+
+The text, logo and design of this site belong to Wohan Tech Limited unless stated otherwise. You may link to the site and quote short passages with credit. Please ask us before any other use.
+
+Map data is © OpenStreetMap contributors and available under the Open Database License.
+
+## Links to other sites
+
+We link to some sites we do not control, such as map services. We are not responsible for their content.
+
+## Liability
+
+To the extent the law allows, we are not liable for loss arising from use of this site or reliance on its content. Nothing in these terms limits liability that cannot be limited by law.
+
+## Governing law
+
+These terms are governed by the laws of the Hong Kong Special Administrative Region.
+
+## Contact
+
+Questions about these terms can be sent to contact@wohan.tech.
+
+## Get in touch
+
+- WOHAN TECH LIMITED (沃含科技有限公司)
+- contact@wohan.tech
+- Room 2705, 27/F, China Resources Building, 26 Harbour Road, Wan Chai, Hong Kong
+- https://wohan.tech/
+
+---
+
+Source: https://wohan.tech/hk/
+
+# 立足香港的技術諮詢與技術開發
+
+沃含科技有限公司為中小企和初創企業規劃、開發並維護軟件系統、人工智能應用和智能硬件，並協助跨境採購、許可和轉讓技術。
+
+## 業務範圍
+
+四項業務，可以單獨委託，也可以貫穿同一個項目。
+
+### 技術諮詢
+
+評估現有系統，指出值得改動的地方，並給出團隊可以執行的方案。
+
+- 技術架構評估
+- 雲端平台應用規劃
+- 系統優化建議
+- 技術管理諮詢
+
+例如：系統又慢又難改，不確定該修還是該換。
+
+### 人工智能與企業系統
+
+把業務需求變成可用的系統，包括在員工和客戶常用的工具裏加入人工智能能力。
+
+- 人工智能應用開發
+- 大語言模型集成
+- 企業應用系統設計
+- 與現有系統對接
+
+例如：訂單、庫存和報價散落在 Excel、電郵和 WhatsApp 裏，想放進一套系統，並自動讀取發票。
+
+### 軟件與智能硬件
+
+開發流動端、網頁端和後端軟件，以及智能設備所需的韌體和配套應用。
+
+- 流動應用程式與網站開發
+- 後端與雲端服務
+- 設備韌體與連接
+- 測試、部署與支援
+
+例如：需要一個給客戶下單的應用，或者讓設備連上手機、自動上傳數據。
+
+### 技術進出口
+
+協助客戶在不同市場之間許可、採購和轉讓軟件、設備與技術，並遵守各地適用的規定。
+
+- 技術許可與轉讓
+- 跨境技術服務
+- 軟件與設備採購
+- 技術文件與交接
+
+例如：想引進海外的軟件或設備，需要有人安排許可、對接和技術交接。
+
+## 過往項目
+
+核心成員加入沃含科技之前完成的項目。
+
+### 幼兒教育 SaaS 平台
+
+教育科技。系統從單體架構遷移到微服務，用容器化和彈性伸縮應對使用高峰。
+
+- 2,000+ 間幼稚園
+- 200萬+ 累計用戶
+- 70萬+ 月活躍用戶
+
+### 社交娛樂應用
+
+消費者流動應用程式。面向朋友聚會的多人遊戲應用，從零開始開發。
+
+- 1,700萬 啟用用戶
+
+### 開放平台與設備接入
+
+軟件與智能設備。把不同廠商的設備接入同一套系統。
+
+- 晨檢、手環、考勤 → 開放平台
+
+### 地區與學校教育系統
+
+公共部門與學校。為地區和學校提供分級權限、共享資源庫和流動裝置編輯。
+
+完成四個課程資源與學校資訊系統項目，對接四個地區的教育數據平台。
+
+## 客戶案例
+
+以下為按常見需求編寫的示例，說明我們會怎樣處理，並非真實客戶項目。
+
+### 零售公司：訂單系統愈用愈慢
+
+- 現況：訂單系統用了八年，推廣期間經常停頓，改一個小功能也要等幾星期。
+- 我們會怎樣做：先檢查程式碼、數據庫和伺服器，找出拖慢速度的環節，再比較修復、分步更換和重建的費用與風險。
+- 你會收到：評估報告、按優先次序排列的改動清單、每個方案的費用估算
+
+### 貿易公司：單據全靠人手輸入
+
+- 現況：訂單來自電郵和 WhatsApp，庫存記在 Excel 裏，同事每天重複輸入發票和裝箱單。
+- 我們會怎樣做：先把訂單、庫存和報價放進一套系統，再加入單據識別：系統讀取發票並填好欄位，由同事核對後儲存。
+- 你會收到：訂單與庫存系統、附人手核對的單據識別、原始碼和使用文件
+
+### 設備廠商：想讓產品連上手機
+
+- 現況：客戶希望用手機查看設備狀態，但團隊沒有韌體和應用程式開發人員。
+- 我們會怎樣做：先做一台能連上手機的樣機，確認連接穩定、耗電可以接受，再開發正式的韌體、手機應用程式和後台。
+- 你會收到：可以示範的樣機、韌體、應用程式與後台、測試記錄和上線支援
+
+### 引進海外軟件：不清楚授權範圍
+
+- 現況：公司想在香港使用並轉售一款海外行業軟件，不確定授權允許甚麼，也沒有人負責對接。
+- 我們會怎樣做：先列出需要的授權，與原廠確認使用、轉售和修改的範圍，再安排系統對接、本地化和技術交接。法律文件由你的律師審閱。
+- 你會收到：授權需求清單、完成對接的軟件、中英文技術文件
+
+## 合作方式
+
+以項目制合作，簽訂書面合約，按約定階段交付。
+
+1. **需求對接**：了解目標、限制條件和現有基礎。
+2. **方案設計**：提交技術方案，寫明範圍、階段和費用。
+3. **開發測試**：分階段開發，每個階段都可以查看實際成果。
+4. **交付維護**：完成部署，移交原始碼和文件，並提供後續維護與優化。
+
+- **原始碼歸你**：付清項目款項後，原始碼歸你所有。
+- **從一開始就保密**：可以先簽保密協議，再談項目細節。
+- **一位負責人跟到底**：從第一次溝通到交付，都由同一位負責人對接。
+
+## 承接項目的地區
+
+- 香港
+- 中國內地
+- 北美
+
+我們主要承接香港中小企和初創企業的項目，包括需要數碼化升級的傳統企業，以及科技和人工智能企業。
+
+也接受中國內地和北美的委託，可以用中英文溝通。
+
+## 談談你的項目
+
+中英文來信均可。我們會在兩個工作日內回覆，再約時間詳細了解。簽訂合約前不收取任何費用。
+
+來信時可以寫明：
+
+- 想解決的問題
+- 現有的系統或產品
+- 期望的時間
+- 預算範圍
+
+## 聯絡我們
+
+- 沃含科技有限公司（WOHAN TECH LIMITED）
+- contact@wohan.tech
+- 香港灣仔港灣道 26 號，華潤大廈 27 樓 2705 室
+- https://wohan.tech/hk/
+
+---
+
+Source: https://wohan.tech/hk/about/
+
+# 關於沃含科技
+
+我們是一家設在香港灣仔的技術諮詢與技術開發公司，為中小企和初創企業提供軟件、人工智能應用和智能硬件方面的服務。
+
+## 誰來負責你的項目
+
+每個項目由同一位負責人全程對接，從第一次溝通、方案、開發到交付都不換人。你隨時知道該找誰，也不用重複介紹自己的業務。
+
+簽訂合約前不收取任何費用，包括最初的溝通。
+
+## 與我們合作，你會得到
+
+1. **一份書面合約**：開工前先提交技術方案，範圍、階段和費用都以書面形式確定。
+2. **看得見的進度**：分階段交付，每個階段都可以查看實際成果。
+3. **屬於你的原始碼**：付清項目款項後，原始碼歸你所有，並連同文件一起移交。
+4. **保密**：可以先簽保密協議，再談項目細節。
+5. **同一位負責人**：從開始到結束，都由同一個人與你對接。
+6. **上線後的支援**：繼續提供維護與優化。
+
+## 業務類別
+
+- 技術諮詢
+- 技術開發
+- 軟硬件開發
+- 技術進出口
+
+## 聯絡我們
+
+- 沃含科技有限公司（WOHAN TECH LIMITED）
+- contact@wohan.tech
+- 香港灣仔港灣道 26 號，華潤大廈 27 樓 2705 室
+- https://wohan.tech/hk/
+
+---
+
+Source: https://wohan.tech/hk/privacy/
+
+# 私隱政策
+
+最後更新：2026 年 12 月 25 日
+
+## 我們是誰
+
+本政策適用於 wohan.tech 網站，以及你發給我們的電郵。沃含科技有限公司（香港灣仔港灣道 26 號華潤大廈 27 樓 2705 室）負責處理本政策所述的個人資料。
+
+## 瀏覽網站時
+
+我們不使用 Cookie，不做瀏覽統計，不投放廣告，網站也沒有表單和帳戶。
+
+如果你用頁面上的語言切換選擇了語言，瀏覽器會儲存這個選擇，方便下次顯示同一種語言。它只存在你的裝置上，不含個人資料，也不會發送給我們。清除瀏覽器中的網站數據即可刪除。
+
+網站託管在 GitHub Pages。GitHub 會出於安全目的記錄訪客的 IP 地址，並受其自身的私隱聲明。公司地圖是本站的圖片；如果你點擊連結開啟地圖服務，則適用該服務的私隱政策。
+
+## 發電郵給我們時
+
+我們會收到你的電郵地址、你提供的姓名和電郵內容，用於回覆、評估你的需求，以及在雙方合作時準備和履行合約。
+
+首次來信請不要發送密碼、身份證明文件或其他敏感資料。
+
+## 還有誰會處理這些資料
+
+我們的電郵服務由阿里雲提供，電郵儲存在其伺服器上，伺服器可能位於香港以外。我們不出售個人資料，只會提供給協助我們營運的服務供應商，或在法律要求時披露。
+
+## 保存多久
+
+往來電郵會保存到處理完你的查詢或合約、並滿足法律要求為止，之後刪除。
+
+## 你的權利
+
+根據香港《個人資料（私隱）條例》（第 486 章），你可以要求查閱和更正我們持有的你的個人資料。請寫信到 contact@wohan.tech。
+
+## 政策更新
+
+如有修改，我們會在本頁發佈新版本並更新日期。
+
+## 聯絡我們
+
+- 沃含科技有限公司（WOHAN TECH LIMITED）
+- contact@wohan.tech
+- 香港灣仔港灣道 26 號，華潤大廈 27 樓 2705 室
+- https://wohan.tech/hk/
+
+---
+
+Source: https://wohan.tech/hk/terms/
+
+# 使用條款
+
+最後更新：2026 年 12 月 25 日
+
+## 關於本條款
+
+本條款適用於你對 wohan.tech 的使用。網站由沃含科技有限公司營運。如不同意本條款，請不要使用本網站。
+
+## 網站資訊
+
+本網站提供關於我們服務的一般資訊，不構成要約或專業意見。我們為你提供的任何服務，均以雙方簽訂的書面合約為準。
+
+我們會盡量保持內容準確和及時，但不保證內容完整或沒有錯誤。
+
+## 內容與商標
+
+除另有說明外，本網站的文字、標誌和設計歸沃含科技有限公司所有。你可以連結到本網站，也可以註明出處後引用少量文字；其他用途請先徵得我們同意。
+
+地圖數據 © OpenStreetMap 貢獻者，依據開放數據庫許可（ODbL）提供。
+
+## 外部連結
+
+本網站會連結到一些不由我們控制的網站，例如地圖服務。我們不對其內容負責。
+
+## 責任限制
+
+在法律允許的範圍內，我們不對因使用本網站或依賴其內容而造成的損失負責。本條款不限制法律規定不得限制的責任。
+
+## 適用法律
+
+本條款受香港特別行政區法律管轄。
+
+## 聯絡方式
+
+對本條款有疑問，請寫信到 contact@wohan.tech。
+
+## 聯絡我們
+
+- 沃含科技有限公司（WOHAN TECH LIMITED）
+- contact@wohan.tech
+- 香港灣仔港灣道 26 號，華潤大廈 27 樓 2705 室
+- https://wohan.tech/hk/
+
+---
+
+Source: https://wohan.tech/zh/
+
+# 立足香港的技术咨询与技术开发
+
+沃含科技有限公司为中小型企业和初创企业规划、开发并维护软件系统、人工智能应用和智能硬件，并协助跨境采购、许可和转让技术。
+
+## 业务范围
+
+四项业务，可以单独委托，也可以贯穿同一个项目。
+
+### 技术咨询
+
+评估现有系统，指出值得改动的地方，并给出团队可以执行的方案。
+
+- 技术架构评估
+- 云平台应用规划
+- 系统优化建议
+- 技术管理咨询
+
+例如：系统又慢又难改，不确定该修还是该换。
+
+### 人工智能与企业系统
+
+把业务需求变成可用的系统，包括在员工和客户常用的工具里加入人工智能能力。
+
+- 人工智能应用开发
+- 大语言模型集成
+- 企业应用系统设计
+- 与现有系统对接
+
+例如：订单、库存和报价散落在 Excel、邮件和 WhatsApp 里，想放进一套系统，并自动读取发票。
+
+### 软件与智能硬件
+
+开发移动端、网页端和后端软件，以及智能设备所需的固件和配套应用。
+
+- 移动应用与网站开发
+- 后端与云服务
+- 设备固件与连接
+- 测试、部署与支持
+
+例如：需要一个给客户下单的应用，或者让设备连上手机、自动上报数据。
+
+### 技术进出口
+
+协助客户在不同市场之间许可、采购和转让软件、设备与技术，并遵守各地适用的规定。
+
+- 技术许可与转让
+- 跨境技术服务
+- 软件与设备采购
+- 技术文档与交接
+
+例如：想引进海外的软件或设备，需要有人安排许可、对接和技术交接。
+
+## 过往项目
+
+核心成员加入沃含科技之前完成的项目。
+
+### 幼教 SaaS 平台
+
+教育科技。系统从单体架构迁移到微服务，用容器化和弹性伸缩应对访问高峰。
+
+- 2,000+ 家幼儿园
+- 200万+ 累计用户
+- 70万+ 月活跃用户
+
+### 社交娱乐应用
+
+消费级移动应用。面向朋友聚会的多人游戏应用，从零做起。
+
+- 1,700万 激活用户
+
+### 开放平台与设备接入
+
+软件与智能设备。把不同厂商的设备接入同一套系统。
+
+- 晨检、手环、考勤 → 开放平台
+
+### 区域与园所教育系统
+
+公共部门与学校。为区域和园所提供分级权限、共享资源库和移动端编辑。
+
+完成四个课程资源与园所信息化项目，对接四个地区的教育数据平台。
+
+## 客户案例
+
+以下为按常见需求编写的示例，说明我们会怎样处理，并非真实客户项目。
+
+### 零售公司：订单系统越用越慢
+
+- 现状：订单系统用了八年，促销时经常卡顿，改一个小功能也要等几周。
+- 我们会怎么做：先检查代码、数据库和服务器，找出拖慢速度的环节，再比较修复、分步替换和重建的费用与风险。
+- 你会拿到：评估报告、按优先级排列的改动清单、每个方案的费用估算
+
+### 贸易公司：单据全靠人手录入
+
+- 现状：订单来自邮件和 WhatsApp，库存记在 Excel 里，同事每天重复录入发票和装箱单。
+- 我们会怎么做：先把订单、库存和报价放进一套系统，再加入单据识别：系统读取发票并填好字段，由同事核对后保存。
+- 你会拿到：订单与库存系统、带人工核对的单据识别、源代码和使用文档
+
+### 设备厂商：想让产品连上手机
+
+- 现状：客户希望用手机查看设备状态，但团队没有固件和应用开发人员。
+- 我们会怎么做：先做一台能连上手机的样机，确认连接稳定、耗电可以接受，再开发正式的固件、手机应用和后台。
+- 你会拿到：可以演示的样机、固件、应用与后台、测试记录和上线支持
+
+### 引进海外软件：不清楚授权范围
+
+- 现状：公司想在香港使用并转售一款海外行业软件，不确定授权允许什么，也没有人负责对接。
+- 我们会怎么做：先列出需要的授权，与原厂确认使用、转售和修改的范围，再安排系统对接、本地化和技术交接。法律文件由你的律师审定。
+- 你会拿到：授权需求清单、完成对接的软件、中英文技术文档
+
+## 合作方式
+
+以项目制合作，签订书面合同，按约定阶段交付。
+
+1. **需求对接**：了解目标、限制条件和现有基础。
+2. **方案设计**：提交技术方案，写明范围、阶段和费用。
+3. **开发测试**：分阶段开发，每个阶段都可以查看实际成果。
+4. **交付维护**：完成部署，移交源代码和文档，并提供后续维护与优化。
+
+- **源代码归你**：付清项目款项后，源代码归你所有。
+- **从一开始就保密**：可以先签保密协议，再谈项目细节。
+- **一位负责人跟到底**：从第一次沟通到交付，都由同一位负责人对接。
+
+## 承接项目的地区
+
+- 中国香港
+- 中国内地
+- 北美
+
+我们主要承接香港中小企业和初创企业的项目，包括需要数字化升级的传统企业，以及科技和人工智能企业。
+
+也接受中国内地和北美的委托，可以用中英文沟通。
+
+## 说说你的项目
+
+中英文来信均可。我们会在两个工作日内回复，再约时间详细了解。签订合同前不收取任何费用。
+
+来信时可以写明：
+
+- 想解决的问题
+- 现有的系统或产品
+- 期望的时间
+- 预算范围
+
+## 联系我们
+
+- 沃含科技有限公司（WOHAN TECH LIMITED）
+- contact@wohan.tech
+- 香港湾仔港湾道 26 号，华润大厦 27 楼 2705 室
+- https://wohan.tech/zh/
+
+---
+
+Source: https://wohan.tech/zh/about/
+
+# 关于沃含科技
+
+我们是一家设在香港湾仔的技术咨询与技术开发公司，为中小型企业和初创企业提供软件、人工智能应用和智能硬件方面的服务。
+
+## 谁来负责你的项目
+
+每个项目由同一位负责人全程对接，从第一次沟通、方案、开发到交付都不换人。你随时知道该找谁，也不用重复介绍自己的业务。
+
+签订合同前不收取任何费用，包括最初的沟通。
+
+## 与我们合作，你会得到
+
+1. **一份书面合同**：开工前先提交技术方案，范围、阶段和费用都以书面形式确定。
+2. **看得见的进度**：分阶段交付，每个阶段都可以查看实际成果。
+3. **属于你的源代码**：付清项目款项后，源代码归你所有，并连同文档一起移交。
+4. **保密**：可以先签保密协议，再谈项目细节。
+5. **同一位负责人**：从开始到结束，都由同一个人与你对接。
+6. **上线后的支持**：继续提供维护与优化。
+
+## 业务类别
+
+- 技术咨询
+- 技术开发
+- 软硬件开发
+- 技术进出口
+
+## 联系我们
+
+- 沃含科技有限公司（WOHAN TECH LIMITED）
+- contact@wohan.tech
+- 香港湾仔港湾道 26 号，华润大厦 27 楼 2705 室
+- https://wohan.tech/zh/
+
+---
+
+Source: https://wohan.tech/zh/privacy/
+
+# 隐私政策
+
+最后更新：2026 年 12 月 25 日
+
+## 我们是谁
+
+本政策适用于 wohan.tech 网站，以及你发给我们的邮件。沃含科技有限公司（香港湾仔港湾道 26 号华润大厦 27 楼 2705 室）负责处理本政策所述的个人资料。
+
+## 浏览网站时
+
+我们不使用 Cookie，不做访问统计，不投放广告，网站也没有表单和账号。
+
+如果你用页面上的语言切换选择了语言，浏览器会保存这个选择，方便下次显示同一种语言。它只存在你的设备上，不含个人资料，也不会发送给我们。清除浏览器中的网站数据即可删除。
+
+网站托管在 GitHub Pages。GitHub 会出于安全目的记录访客的 IP 地址，并适用其自身的隐私声明。公司地图是本站的图片；如果你点击链接打开地图服务，则适用该服务的隐私政策。
+
+## 发邮件给我们时
+
+我们会收到你的邮箱地址、你提供的姓名和邮件内容，用于回复、评估你的需求，以及在双方合作时准备和履行合同。
+
+首次来信请不要发送密码、身份证件或其他敏感资料。
+
+## 还有谁会处理这些资料
+
+我们的邮箱由阿里云提供，邮件存储在其服务器上，服务器可能位于香港以外。我们不出售个人资料，只会提供给协助我们运营的服务商，或在法律要求时披露。
+
+## 保存多久
+
+往来邮件会保存到处理完你的咨询或合同、并满足法律要求为止，之后删除。
+
+## 你的权利
+
+根据香港《个人资料（私隐）条例》（第 486 章），你可以要求查阅和更正我们持有的你的个人资料。请写信到 contact@wohan.tech。
+
+## 政策更新
+
+如有修改，我们会在本页发布新版本并更新日期。
+
+## 联系我们
+
+- 沃含科技有限公司（WOHAN TECH LIMITED）
+- contact@wohan.tech
+- 香港湾仔港湾道 26 号，华润大厦 27 楼 2705 室
+- https://wohan.tech/zh/
+
+---
+
+Source: https://wohan.tech/zh/terms/
+
+# 使用条款
+
+最后更新：2026 年 12 月 25 日
+
+## 关于本条款
+
+本条款适用于你对 wohan.tech 的使用。网站由沃含科技有限公司运营。如不同意本条款，请不要使用本网站。
+
+## 网站信息
+
+本网站提供关于我们服务的一般信息，不构成要约或专业意见。我们为你提供的任何服务，均以双方签订的书面合同为准。
+
+我们会尽量保持内容准确和及时，但不保证内容完整或没有错误。
+
+## 内容与商标
+
+除另有说明外，本网站的文字、标志和设计归沃含科技有限公司所有。你可以链接到本网站，也可以注明出处后引用少量文字；其他用途请先征得我们同意。
+
+地图数据 © OpenStreetMap 贡献者，依据开放数据库许可（ODbL）提供。
+
+## 外部链接
+
+本网站会链接到一些不由我们控制的网站，例如地图服务。我们不对其内容负责。
+
+## 责任限制
+
+在法律允许的范围内，我们不对因使用本网站或依赖其内容而造成的损失负责。本条款不限制法律规定不得限制的责任。
+
+## 适用法律
+
+本条款受香港特别行政区法律管辖。
+
+## 联系方式
+
+对本条款有疑问，请写信到 contact@wohan.tech。
+
+## 联系我们
+
+- 沃含科技有限公司（WOHAN TECH LIMITED）
+- contact@wohan.tech
+- 香港湾仔港湾道 26 号，华润大厦 27 楼 2705 室
+- https://wohan.tech/zh/
